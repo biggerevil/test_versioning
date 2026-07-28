@@ -3,7 +3,7 @@ package sdk
 import "testing"
 
 func TestVersion(t *testing.T) {
-	if got, want := Version(), "v1.0.0"; got != want {
+	if got, want := Version(), "v1.1.0"; got != want {
 		t.Fatalf("Version() = %q, want %q", got, want)
 	}
 }
