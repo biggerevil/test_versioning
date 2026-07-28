@@ -1,7 +1,7 @@
 // Package sdk is a small module used to demonstrate Go module versioning.
 package sdk
 
-const version = "v2.1.1"
+const version = "v3.0.0"
 
 // Version returns the version represented by this source snapshot.
 func Version() string {
